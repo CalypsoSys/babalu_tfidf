@@ -1,0 +1,5 @@
+/.vscode/
+/example/*.txt
+!/example/sample.txt
+*.exe
+*.test
